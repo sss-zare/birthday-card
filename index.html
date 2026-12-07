@@ -10,7 +10,7 @@
 main{position:relative;margin:auto;max-width:620px;min-height:100svh;padding:50px 28px 30px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}.date{font-size:14px;letter-spacing:1px;color:var(--gold);margin:0 0 14px}.english{font:italic clamp(34px,6vw,48px)/1.1 'Cormorant Garamond',Georgia,serif;color:#d4a0aa;margin:0 0 6px}h1{font-size:clamp(34px,7vw,50px);font-weight:500;line-height:1.7;margin:0;color:#ffe9d0;letter-spacing:-1px}.intro{font-size:17px;font-weight:300;color:#dbbdc7;line-height:2;margin:5px 0 0}.scene{width:min(380px,100%);height:255px;position:relative;margin-top:8px;isolation:isolate}.aura{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 60%,#edbb6740,transparent 65%);filter:blur(16px)}
 .cake{position:absolute;width:204px;height:146px;bottom:25px;left:50%;transform:translateX(-50%);filter:drop-shadow(0 18px 22px #10050dcc)}.plate{position:absolute;bottom:-9px;left:-32px;width:268px;height:25px;border-radius:50%;background:linear-gradient(#efdaaf,#8b6042);box-shadow:0 6px 0 #53372e}.layer{position:absolute;bottom:0;width:204px;height:91px;border-radius:50% / 15%;background:linear-gradient(90deg,#ac556b,#e89bad 40%,#dc859a 70%,#a34d63);box-shadow:inset 0 -7px 0 #7c394b,inset 0 -30px 0 #bb637a}.layer:before{content:'';position:absolute;left:0;top:-9px;width:204px;height:40px;border-radius:50%;background:radial-gradient(ellipse at 40% 40%,#ffe8df,#e6aeb5);box-shadow:0 7px 0 #ffd7d5}.icing{position:absolute;top:69px;left:0;width:204px;height:27px;display:flex;justify-content:space-around;overflow:hidden}.icing i{width:15px;height:25px;border-radius:0 0 12px 12px;background:#ffd7d5}.icing i:nth-child(even){height:15px}.pearls{position:absolute;bottom:11px;left:11px;right:11px;border-bottom:5px dotted #ffe5d4;border-radius:50%;height:13px}.candles{position:absolute;top:10px;left:50%;transform:translateX(-50%);display:flex;gap:26px;z-index:2}.candle{width:9px;height:48px;position:relative;border-radius:3px;background:repeating-linear-gradient(135deg,#fff1d2 0 6px,#b87982 6px 11px);box-shadow:2px 0 3px #0004}.candle:before{content:'';position:absolute;width:2px;height:8px;top:-7px;left:4px;background:#392325}.flame{position:absolute;top:-30px;left:-3px;width:15px;height:25px;border-radius:55% 45% 45% 45%;background:radial-gradient(ellipse at 50% 75%,#fffde8 12%,#ffda78 40%,#ef9743 80%);box-shadow:0 0 15px #ffd17a99,0 0 45px #f4bb7044;transform-origin:50% 100%;animation:flicker .7s ease-in-out infinite alternate}.candle:nth-child(2) .flame{animation-delay:-.4s}.candle:nth-child(3) .flame{animation-delay:-.2s}@keyframes flicker{0%{transform:rotate(-5deg) scale(.93,1.05)}100%{transform:rotate(6deg) scale(1.07,.92)}}.out .flame{animation:none;opacity:0;transform:scale(0);transition:.5s}.smoke{position:absolute;top:-20px;left:2px;width:6px;height:15px;border-radius:50%;opacity:0;background:#f4dfd3;filter:blur(3px)}.out .smoke{animation:smoke 2s ease-out both}@keyframes smoke{20%{opacity:.5}100%{opacity:0;transform:translate(12px,-65px) scale(2)}}
 .wish{color:#d8b8c2;font-size:15px;margin:0 0 15px}.primary{border:1px solid #e8c58c70;padding:12px 29px;min-width:208px;border-radius:50px;background:linear-gradient(110deg,#f3d9aa,#d5ac71);color:#3b2330;box-shadow:0 5px 25px #e6bf7620;font-weight:600;transition:transform .2s,box-shadow .2s}.primary:hover{transform:translateY(-3px);box-shadow:0 8px 35px #e6bf7640}.letter{max-width:445px;margin-top:26px;line-height:2.2;font-size:17px;color:#edced5;display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows 1.2s,opacity 1.2s,margin 1.2s}.letter.show{grid-template-rows:1fr;opacity:1}.letter>div{overflow:hidden}.letter p{margin:0 0 12px}.letter strong{font-weight:500;color:var(--gold)}.signature{color:#b691a1;font-size:14px;margin:25px 0 0}.sound{position:fixed;top:20px;left:20px;z-index:7;color:#e0c3ce;background:#3a2034cc;border:1px solid #b07d9040;padding:8px 14px;border-radius:30px;font-size:14px;backdrop-filter:blur(8px)}.balloon{position:fixed;bottom:-150px;width:52px;height:66px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#ffffff70,transparent 28%),var(--color);box-shadow:inset -8px -6px 20px #0002;opacity:.65;animation:floatup var(--time) linear infinite;animation-delay:var(--delay);z-index:0;pointer-events:none}.balloon:before{content:'';position:absolute;bottom:-5px;left:22px;border-left:4px solid transparent;border-right:4px solid transparent;border-bottom:6px solid var(--color)}.balloon:after{content:'';position:absolute;top:71px;left:26px;width:1px;height:70px;background:#c9b3b56b}@keyframes floatup{0%{transform:translateY(0) rotate(-8deg);opacity:0}10%,85%{opacity:.5}97%{transform:translateY(calc(-100svh - 160px)) rotate(10deg) scale(1);opacity:.4}100%{transform:translateY(calc(-100svh - 160px)) scale(1.35);opacity:0}}.enter{animation:enter 1.4s both}@keyframes enter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}@media(max-width:600px){main{padding:80px 24px 30px}.balloon{width:32px;height:43px}.balloon:before{left:12px}.balloon:after{left:16px;top:49px}.intro{font-size:16px}.scene{height:240px}.sound{top:14px;left:14px}.letter{font-size:16px}}
-html.reduce-motion *,html.reduce-motion *:before,html.reduce-motion *:after{animation:none!important;transition:none!important}html.reduce-motion .balloon{display:none}html.reduce-motion .flame{transform:none}
+
 
 /* Celebration styling, version 1.2 */
 .bunting{position:absolute;top:15px;width:min(42vw,340px);height:130px;z-index:2;pointer-events:none;direction:ltr;filter:drop-shadow(0 5px 8px #0003)}
@@ -33,7 +33,7 @@ html.reduce-motion *,html.reduce-motion *:before,html.reduce-motion *:after{anim
 .party-balloon:before{content:'';position:absolute;left:calc(50% - 4px);bottom:-5px;border-left:4px solid transparent;border-right:4px solid transparent;border-bottom:7px solid var(--balloon-color)}
 .party-balloon:after{content:'';position:absolute;left:50%;top:calc(100% + 6px);width:12px;height:85px;border-left:1px solid #ffe6e599;border-radius:50%;transform:rotate(5deg)}
 @keyframes party-rise{0%{transform:translate3d(0,0,0) rotate(-7deg);opacity:0}6%{opacity:.93}40%{transform:translate3d(var(--sway),calc(-45svh - 120px),0) rotate(7deg)}80%{opacity:.93}100%{transform:translate3d(var(--drift),calc(-100svh - 340px),0) rotate(-5deg);opacity:0}}
-html.reduce-motion .celebration-balloons{display:none}
+
 
 .gift-section{position:relative;min-height:100svh;text-align:center;padding:80px 24px 35px;background:radial-gradient(ellipse at 50% 80%,#a4386840,transparent 65%),linear-gradient(#240f20,#40152f);overflow:hidden}
 .gift-section[hidden]{display:none}
@@ -58,7 +58,6 @@ html.reduce-motion .celebration-balloons{display:none}
 .bow:before{right:7px;border-radius:60% 70% 20% 65%;transform:rotate(22deg)}.bow:after{left:7px;border-radius:70% 60% 65% 20%;transform:rotate(-22deg)}
 @keyframes gift-sway{from{transform:rotate(var(--tilt)) translateY(0)}to{transform:rotate(calc(var(--tilt) + 2deg)) translateY(-5px)}}
 @media(max-width:540px){.gift-stage{transform:scale(.7);width:480px;margin-left:-70px;margin-right:-70px;height:200px;margin-top:0;transform-origin:center bottom}.gift-section{padding:55px 25px 35px}.gift-section .letter{font-size:16px}.gift-section .signature{margin-top:20px}}
-.enable-motion{font:inherit;font-size:15px;color:#332032;background:#ffe0a2;border:0;border-radius:30px;padding:10px 20px;margin:0 0 18px;position:relative;z-index:6}
 </style>
 </head>
 <body>
@@ -88,20 +87,7 @@ html.reduce-motion .celebration-balloons{display:none}
 </div>
 <p class="signature">با کلی مهر، سجاد</p></div></section>
 <script>
-// ID: HANIEH-BIRTHDAY-WEB-001 | Version: 1.8
-let reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-document.documentElement.classList.toggle('reduce-motion',reduced);
-if(reduced){
-  const enableMotion=document.createElement('button');
-  enableMotion.className='enable-motion';
-  enableMotion.textContent='فعال‌کردن انیمیشن‌ها ✨';
-  enableMotion.addEventListener('click',()=>{
-    reduced=false;
-    document.documentElement.classList.remove('reduce-motion');
-    enableMotion.remove();
-  });
-  document.querySelector('main').prepend(enableMotion);
-}
+// ID: HANIEH-BIRTHDAY-WEB-001 | Version: 1.9
 const ambient=document.getElementById('ambient');
 for(let i=0;i<38;i++){const s=document.createElement('i');s.className='star';s.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:-${Math.random()*5}s`;ambient.append(s)}
 ['#bf6c86','#bd9465','#816b9e','#bc879c','#9c617d','#cda877'].forEach((color,i)=>{const b=document.createElement('div');b.className='balloon';b.style.cssText=`left:${[3,13,87,94,6,90][i]}%;--color:${color};--time:${16+i*2}s;--delay:-${i*4}s`;document.body.append(b)});
@@ -128,7 +114,6 @@ balloonLayer.className='celebration-balloons';
 balloonLayer.setAttribute('aria-hidden','true');
 document.body.append(balloonLayer);
 function launchBirthdayBalloons(){
-  if(reduced)return;
   balloonLayer.replaceChildren();
   const colors=['#ff4085','#ffcc24','#26d9ad','#3ebcff','#ad72ff','#ff833f','#ff6bd3','#62dc7a'];
   for(let i=0;i<36;i++){
@@ -143,7 +128,6 @@ function launchBirthdayBalloons(){
   }
 }
 function burst(){
-  if(reduced)return;
   launchBirthdayBalloons();
   const now=performance.now();
   celebrationUntil=now+6000;
@@ -194,7 +178,6 @@ function revealGiftsAfterCelebration(){
     giftObserver.observe(giftSection);
     const start=window.scrollY;
     const target=giftSection.getBoundingClientRect().top+start;
-    if(reduced){window.scrollTo(0,target);giftSection.classList.add('visible');return}
     const started=performance.now();
     function scrollToGifts(now){
       const progress=Math.min((now-started)/3200,1);
@@ -204,7 +187,7 @@ function revealGiftsAfterCelebration(){
       else scrollFrame=0;
     }
     scrollFrame=requestAnimationFrame(scrollToGifts);
-  },reduced?800:1600);
+  },1600);
 }
 function stopAutomaticScroll(){if(scrollFrame){cancelAnimationFrame(scrollFrame);scrollFrame=0}}
 addEventListener('wheel',stopAutomaticScroll,{passive:true});
